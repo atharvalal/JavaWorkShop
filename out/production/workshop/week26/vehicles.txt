@@ -1,0 +1,4 @@
+Type       Name            Speed      Field1     Field2     Field3    
+Bike       Honda           120        6          true       12000.00  
+Type       Name            Speed      Field1     Field2     Field3    
+Car        KIA             120        5          12.00      120.00    
